@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Media outputs & temporary assets
+*.zip
+output_logos/
+output_webp/
+input_images/
+
+# WordPress sensitive files (never commit credentials)
+wp-config.php
+.env
+*.sql
+*.log
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

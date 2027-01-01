@@ -1,0 +1,36 @@
+# Dariush Remote - Optimized robots.txt for Technical SEO + GEO / LLMO
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /my-account/
+Disallow: /?s=
+Disallow: /search/
+Disallow: /*?add-to-cart=
+Disallow: /*?orderby=
+Disallow: /*?filter_
+Disallow: /*?min_price=
+Disallow: /*?max_price=
+Disallow: /*?rating_filter=
+
+# Explicit Crawl Permission for Generative AI / Answer Engines (GEO & LLMO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://dariushremote.com/sitemap_index.xml
